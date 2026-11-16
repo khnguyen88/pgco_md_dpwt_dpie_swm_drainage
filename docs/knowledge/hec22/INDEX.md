@@ -16,7 +16,7 @@
 | 4 | Urban Hydrologic Procedures | 21–36 | [ch04_hydrology.md](ch04_hydrology.md) |
 | 5 | Roadway Pavement Drainage | 37–57 | [ch05_pavement_drainage.md](ch05_pavement_drainage.md) |
 | 6 | Roadside and Median Channels | 59–79 | [ch06_roadside_channels.md](ch06_roadside_channels.md) |
-| 7 | Inlet Design | 81–125 | [ch07_inlet_design.md](ch07_inlet_design.md) |
+| 7 | Inlet Design | 81–125 | *split — see below* |
 | 8 | Storm Drain Structures | 127–135 | [ch08_storm_drain_structures.md](ch08_storm_drain_structures.md) |
 | 9 | Storm Drain Conduits | 137–177 | *split — see below* |
 | 10 | Detention and Retention | 179–229 | *split — see below* |
@@ -27,6 +27,15 @@
 | App. C | Mean Velocity in Triangular Channel | 279 | *(in overview ref file)* |
 
 ---
+
+## Ch.7 — Inlet Design (split)
+
+| Sub-file | Sections | HEC22 Pages | Topics |
+|---------|---------|------------|-------|
+| [ch07a_inlet_types.md](ch07a_inlet_types.md) | §7.1 | 81–90 | Grate, curb-opening, slotted, combination inlets; Tables 7.1–7.3 |
+| [ch07b_inlets_on_grade.md](ch07b_inlets_on_grade.md) | §7.2 | 91–104 | Interception, splash-over, Eqs 7.1–7.13, Table 7.4 |
+| [ch07c_inlets_in_sags.md](ch07c_inlets_in_sags.md) | §7.3 | 105–114 | Weir/orifice sag capacity, Eqs 7.14–7.21, Table 7.5 |
+| [ch07d_inlet_location_median.md](ch07d_inlet_location_median.md) | §7.4–7.5 | 115–125 | Inlet spacing, Eqs 7.22–7.25, median/embankment inlets |
 
 ## Ch.9 — Storm Drain Conduits (split)
 

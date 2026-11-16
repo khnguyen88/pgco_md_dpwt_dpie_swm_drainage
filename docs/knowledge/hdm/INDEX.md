@@ -14,7 +14,19 @@
 | 2 | Hydrology | Rational Method, NRCS, Tc, climate change adjustments | [ch02_hydrology.md](ch02_hydrology.md) |
 | 3 | Channels | Channel types, Manning's n, specific energy, stable design | [ch03_channels.md](ch03_channels.md) |
 | 4 | Culverts | Hydraulic design, inlet/outlet control, materials, rehabilitation | [ch04_culverts.md](ch04_culverts.md) |
-| 5 | Storm Drain Systems | Inlets, pipes, HGL computation, design spread | [ch05_storm_drain_systems.md](ch05_storm_drain_systems.md) |
+| 5 | Storm Drain Systems | Inlets, pipes, HGL computation, design spread | *split — see below* |
+
+---
+
+## Ch.5 — Storm Drain Systems (split)
+
+| Sub-file | Sections | Manual Pages | Topics |
+|---------|---------|-------------|-------|
+| [ch05a_overview_design_spread.md](ch05a_overview_design_spread.md) | §5.1–5.3.2 | 5-1 to 5-10 | Definitions, general considerations, design frequency, spread, Table 5-1 |
+| [ch05b_inlet_design.md](ch05b_inlet_design.md) | §5.3.3 | 5-11 to 5-21 | Inlet types/spacing, Eqs 5.1–5.14, Tables 5-2 & 5-3 |
+| [ch05c_pipes_access_bends.md](ch05c_pipes_access_bends.md) | §5.3.4–5.3.7 | 5-21 to 5-23 | Pipe size/slope/velocity, outfalls, access holes, bends, Eqs 5.15–5.16 |
+| [ch05d_hgl_analysis_roadway.md](ch05d_hgl_analysis_roadway.md) | §5.4–5.5 | 5-23 to 5-30 | HGL computation, Eqs 5.17–5.20, roadway geometrics |
+| [ch05e_design_aids_kb_table.md](ch05e_design_aids_kb_table.md) | §5.6–5.7 | 5-31 to 5-43 | References, Table 5-4 Kb values, design charts and forms |
 
 ---
 
