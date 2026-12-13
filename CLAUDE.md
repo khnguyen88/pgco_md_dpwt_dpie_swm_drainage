@@ -76,6 +76,7 @@ WQv = P × Rv × A / 12
 | [`docs/knowledge/pgco_swm_ref.md`](docs/knowledge/pgco_swm_ref.md) | PGCo SWM — chapters, BMP sizing, permit process, floodplain |
 | [`docs/knowledge/mdot_drainage_ref.md`](docs/knowledge/mdot_drainage_ref.md) | MDOT HDM — hydrology, channels, culverts, climate change |
 | [`docs/knowledge/hec22_ref.md`](docs/knowledge/hec22_ref.md) | HEC-22 — gutters, inlets, storm drain pipes, detention, pumps |
+| [`docs/knowledge/drainage_details/`](docs/knowledge/drainage_details/README.md) | Standard drainage details (MDOT SHA, MCDOT, PG County SD-series): depth/cover limits, dimension tables, notes, citations; PG DPIE 2025 checklist; MCDOT criteria |
 
 ---
 
